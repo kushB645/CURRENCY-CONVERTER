@@ -27,7 +27,7 @@ body{
 }
 
 .container h2{
-    font-size:25px;
+    font-size:30px;
     text-align: center;
     text-decoration: underline ;
 }
@@ -149,4 +149,5 @@ i:hover{
     font-size: 20px;
 }
 }
+
 
